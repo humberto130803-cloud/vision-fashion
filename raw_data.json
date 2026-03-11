@@ -1,0 +1,53 @@
+{
+  "google": {
+    "name": "Vision Fashion",
+    "category": "Óptica",
+    "address": "3G2Q+3C3, San Miguelito, Provincia de Panamá",
+    "phone": "388-7846",
+    "website": "",
+    "hours": {
+      "info": "miércoles, De 8 a.m. a 5:30 p.m., Copiar el horario de atención"
+    },
+    "rating": "4.0",
+    "review_count": "",
+    "reviews": [
+      {
+        "name": "Darian Serracin\n2 opiniones · 17 fotos",
+        "stars": "1",
+        "text": "He comprado 2 lentes aquí en menos de 1 año por mala calidad.\n\nLa primera vez que se me dañaron, fue con una simple caída: uno de los tornillos…"
+      },
+      {
+        "name": "Darian Serracin\n2 opiniones · 17 fotos",
+        "stars": "1",
+        "text": "He comprado 2 lentes aquí en menos de 1 año por mala calidad.\n\nLa primera vez que se me dañaron, fue con una simple caída: uno de los tornillos…"
+      },
+      {
+        "name": "Berenice Mariè\nLocal Guide · 39 opiniones · 64 fotos",
+        "stars": "5",
+        "text": "Es una de las pocas opticas que me venden bien mis lentes de contacto a un precio economico 🩷…"
+      },
+      {
+        "name": "Berenice Mariè\nLocal Guide · 39 opiniones · 64 fotos",
+        "stars": "5",
+        "text": "Es una de las pocas opticas que me venden bien mis lentes de contacto a un precio economico 🩷…"
+      },
+      {
+        "name": "Alfonso Piñate\n1 opinión",
+        "stars": "5",
+        "text": "Te atienden muy bien y los precios son buenos. Me han sacado de emergencias más de una vez."
+      },
+      {
+        "name": "Alfonso Piñate\n1 opinión",
+        "stars": "5",
+        "text": "Te atienden muy bien y los precios son buenos. Me han sacado de emergencias más de una vez."
+      }
+    ],
+    "photos_downloaded": []
+  },
+  "social": {},
+  "socials_urls": {
+    "instagram": "",
+    "facebook": ""
+  },
+  "scraped_at": "2026-03-11T09:07:44.905300"
+}
